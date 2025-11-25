@@ -1,0 +1,27 @@
+Data-Science-Learning-Journey/          <-- ROOT FOLDER
+│
+├── .gitignore                          <-- Standard Python ignore file
+├── README.md                           <-- Your Master Index (Learning Log)
+├── requirements.txt                    <-- List of libraries (pandas, numpy, etc.)
+│
+├── 01_Python_Libraries/                <-- For Numpy & Pandas basics
+│   ├── 01_NumPy_Basics.ipynb
+│   ├── 02_Pandas_DataFrames.ipynb
+│   └── data/                           <-- Small practice CSVs go here
+│
+├── 02_Machine_Learning_Models/         <-- Your "ML Models" study code
+│   ├── 01_Linear_Regression/
+│   │   └── linear_reg_scratch.ipynb
+│   ├── 02_Logistic_Regression/
+│   │   └── logistic_model.ipynb
+│   └── 03_Decision_Trees/
+│       └── tree_visualizer.ipynb
+│
+├── 03_Deep_Learning/                   <-- Your "Deep Learning" codes
+│   ├── 01_Neural_Net_Basics.ipynb
+│   └── 02_Simple_CNN.ipynb
+│
+└── 04_Course_Assignments/              <-- SPECIFIC folder for your Q&A files
+    ├── Assignment_1_Python_Basics.ipynb
+    ├── Assignment_2_Pandas_EDA.ipynb
+    └── Assignment_3_Model_Building.ipynb
